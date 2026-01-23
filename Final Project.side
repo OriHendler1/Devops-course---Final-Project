@@ -109,17 +109,16 @@
       ],
       "value": ""
     }, {
-      "id": "a06622b6-ba75-42aa-bb41-6671954ae134",
+      "id": "e3031caa-ba0a-400d-8a90-49706f912f41",
       "comment": "",
-      "command": "assertText",
-      "target": "css=.popup-title",
+      "command": "waitForElementVisible",
+      "target": "css=.popup-emoji",
       "targets": [
-        ["css=.popup-title", "css:finder"],
-        ["xpath=//div[@id='popupOverlay']/div/h2", "xpath:idRelative"],
-        ["xpath=//h2", "xpath:position"],
-        ["xpath=//h2[contains(.,'ההודעה נשלחה בהצלחה!')]", "xpath:innerText"]
+        ["css=.popup-emoji", "css:finder"],
+        ["xpath=//div[@id='popupOverlay']/div/div", "xpath:idRelative"],
+        ["xpath=//div[13]/div/div", "xpath:position"]
       ],
-      "value": "ההודעה נשלחה בהצלחה!"
+      "value": "30000"
     }, {
       "id": "81545c73-0e19-4a04-97a1-c3e9faa64106",
       "comment": "",
@@ -155,6 +154,17 @@
         ["xpath=//button[contains(.,'✨ סגור')]", "xpath:innerText"]
       ],
       "value": ""
+    }, {
+      "id": "a06622b6-ba75-42aa-bb41-6671954ae134",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.subtitle",
+      "targets": [
+        ["css=.subtitle", "css:finder"],
+        ["xpath=//p", "xpath:position"],
+        ["xpath=//p[contains(.,'deploy your message to production')]", "xpath:innerText"]
+      ],
+      "value": "deploy your message to production"
     }, {
       "id": "da9d39c1-bdb3-4488-86b6-03020576e081",
       "comment": "",
