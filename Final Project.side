@@ -1,0 +1,241 @@
+{
+  "id": "b6fb891b-cb61-486e-b0e9-d594d6ca7c2e",
+  "version": "2.0",
+  "name": "Final Project",
+  "url": "https://wordier-allowedly-alethea.ngrok-free.dev",
+  "tests": [{
+    "id": "d10938fe-6346-47b3-90dd-95ca7c4e584c",
+    "name": "test 1",
+    "commands": [{
+      "id": "aba8ad8f-b773-4028-bad2-353e6af99274",
+      "comment": "",
+      "command": "open",
+      "target": "/OriOhadMayNetanelLiel/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "22673b86-1817-4772-8367-039dcd7a13df",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "2576x1408",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a60a6a1e-83ce-448d-bc28-81e3970b22d9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.inline-flex",
+      "targets": [
+        ["css=.inline-flex", "css:finder"],
+        ["xpath=//button[@type='button']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/main/div/div/section/div/footer/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Visit Site')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ee949dba-1a74-4b59-b008-a49a674f9b4c",
+      "comment": "",
+      "command": "click",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'DevOps Message Center')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7ca588ff-83a7-4e18-862e-939f8db8c2a5",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'DevOps Message Center')]", "xpath:innerText"]
+      ],
+      "value": "DevOps Message Center"
+    }, {
+      "id": "4c70dcec-c0d4-40ee-b3d0-c5ce584f7c6e",
+      "comment": "",
+      "command": "click",
+      "target": "css=label > span:nth-child(2)",
+      "targets": [
+        ["css=label > span:nth-child(2)", "css:finder"],
+        ["xpath=//span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'הכנס את ההודעה שלך')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e57a4069-369a-41d4-b05c-a7d0bc6c07d6",
+      "comment": "",
+      "command": "click",
+      "target": "id=messageInput",
+      "targets": [
+        ["id=messageInput", "id"],
+        ["css=#messageInput", "css:finder"],
+        ["xpath=//input[@id='messageInput']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9bb1e842-5477-49b4-9666-12fda7a50c11",
+      "comment": "",
+      "command": "clickAt",
+      "target": "id=messageInput",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3ffb6a93-1863-4374-a741-d4225c59aeb5",
+      "comment": "",
+      "command": "type",
+      "target": "id=messageInput",
+      "targets": [
+        ["id=messageInput", "id"],
+        ["css=#messageInput", "css:finder"],
+        ["xpath=//input[@id='messageInput']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "אורי הנדלר"
+    }, {
+      "id": "8a936524-cdd0-42d4-9929-45f6d08db114",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-content",
+      "targets": [
+        ["css=.btn-content", "css:finder"],
+        ["xpath=//button[@id='submitBtn']/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a06622b6-ba75-42aa-bb41-6671954ae134",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.popup-title",
+      "targets": [
+        ["css=.popup-title", "css:finder"],
+        ["xpath=//div[@id='popupOverlay']/div/h2", "xpath:idRelative"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'ההודעה נשלחה בהצלחה!')]", "xpath:innerText"]
+      ],
+      "value": "ההודעה נשלחה בהצלחה!"
+    }, {
+      "id": "81545c73-0e19-4a04-97a1-c3e9faa64106",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.btn-content",
+      "targets": [
+        ["css=.btn-content", "css:finder"],
+        ["xpath=//button[@id='submitBtn']/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "77ac76a2-6a68-4d7e-b8c8-e335cb3ce2ce",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.btn-content",
+      "targets": [
+        ["css=.btn-content", "css:finder"],
+        ["xpath=//button[@id='submitBtn']/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "51471e4b-d1c1-44ae-a92e-24d8f5cb9433",
+      "comment": "",
+      "command": "click",
+      "target": "css=.popup-close-btn",
+      "targets": [
+        ["css=.popup-close-btn", "css:finder"],
+        ["xpath=//button[@onclick='closePopup()']", "xpath:attributes"],
+        ["xpath=//div[@id='popupOverlay']/div/button", "xpath:idRelative"],
+        ["xpath=//div[9]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'✨ סגור')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "da9d39c1-bdb3-4488-86b6-03020576e081",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=label > span:nth-child(2)",
+      "targets": [
+        ["css=label > span:nth-child(2)", "css:finder"],
+        ["xpath=//span[2]", "xpath:position"],
+        ["xpath=//span[contains(.,'הכנס את ההודעה שלך')]", "xpath:innerText"]
+      ],
+      "value": "הכנס את ההודעה שלך"
+    }, {
+      "id": "d614edc8-3116-4f19-af6e-71e27c333db2",
+      "comment": "",
+      "command": "click",
+      "target": "id=submitBtn",
+      "targets": [
+        ["id=submitBtn", "id"],
+        ["css=#submitBtn", "css:finder"],
+        ["xpath=//button[@id='submitBtn']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c290bf67-0ae9-455f-ba6a-c58ae9429c86",
+      "comment": "",
+      "command": "click",
+      "target": "id=messageInput",
+      "targets": [
+        ["id=messageInput", "id"],
+        ["css=#messageInput", "css:finder"],
+        ["xpath=//input[@id='messageInput']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e9fa3217-7512-4ce1-b5ff-104d0d0f5140",
+      "comment": "",
+      "command": "type",
+      "target": "id=messageInput",
+      "targets": [
+        ["id=messageInput", "id"],
+        ["css=#messageInput", "css:finder"],
+        ["xpath=//input[@id='messageInput']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "אוהד"
+    }, {
+      "id": "4b8a4160-c0f3-4e19-98b1-afac59297459",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-content",
+      "targets": [
+        ["css=.btn-content", "css:finder"],
+        ["xpath=//button[@id='submitBtn']/span", "xpath:idRelative"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c166bf21-68ad-4c7b-b55e-079c2593109b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.popup-close-btn",
+      "targets": [
+        ["css=.popup-close-btn", "css:finder"],
+        ["xpath=//button[@onclick='closePopup()']", "xpath:attributes"],
+        ["xpath=//div[@id='popupOverlay']/div/button", "xpath:idRelative"],
+        ["xpath=//div[9]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'✨ סגור')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "c08e8aef-5882-4fcb-8f4f-a8bdbb51d6d4",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["d10938fe-6346-47b3-90dd-95ca7c4e584c"]
+  }],
+  "urls": ["https://wordier-allowedly-alethea.ngrok-free.dev/"],
+  "plugins": []
+}
