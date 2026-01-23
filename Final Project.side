@@ -81,7 +81,7 @@
     }, {
       "id": "9bb1e842-5477-49b4-9666-12fda7a50c11",
       "comment": "",
-      "command": "clickAt",
+      "command": "click",
       "target": "id=messageInput",
       "targets": [],
       "value": ""
